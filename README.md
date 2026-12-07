@@ -1,17 +1,8 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:0ea5e9&height=190&section=header&text=Asim%20Shahzad&fontSize=46&fontColor=ffffff&fontAlignY=36&desc=Full-Stack%20%26%20AI%20Product%20Engineer&descAlignY=58&descSize=18" alt="Asim Shahzad, Full-Stack and AI Product Engineer" />
-</p>
+# Asim Shahzad
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Focus-AI%20%2B%20Full--Stack-1e3a8a?style=flat-square" alt="AI + Full-Stack" />
-  <img src="https://img.shields.io/badge/Open%20to-Product%20%26%20AI%20Work-0ea5e9?style=flat-square" alt="Open to product and AI work" />
-</p>
+**Full-Stack & AI Product Engineer**
 
----
-
-## About me
-
-I'm Asim, a full-stack engineer. I build web and mobile products from the database up, and lately most of my time goes into adding AI to them.
+I build web and mobile products from the database up, and lately most of my time goes into adding AI to them.
 
 I started out with PHP and Laravel, and that's still where I'm fastest on the backend. Over the years the work pulled me into other stacks: Next.js and React on the frontend, Node.js and Supabase on the backend, Flutter when a product needs a mobile app, and Shopify for clients who sell online. These days I spend a lot of time in Python building AI agents and LLM features.
 
@@ -67,11 +58,3 @@ Cross-platform apps on the same backend as the web, and stores with custom check
 ## Get in touch
 
 If you're building something and need a hand with the backend, the frontend or the AI part, feel free to reach out.
-
-<p align="center">
-  <a href="https://github.com/asimshazad"><img src="https://img.shields.io/badge/GitHub-asimshazad-181717?style=for-the-badge&logo=github" alt="GitHub" /></a>
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,50:1e3a8a,100:0f172a&height=100&section=footer" alt="" />
-</p>
